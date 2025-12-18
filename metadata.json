@@ -1,0 +1,5 @@
+{
+  "name": "ToolForge",
+  "description": "A visual editor for defining, testing, and exporting Function Calling definitions (Tools) for Gemini and other LLMs. Features AI-assisted generation.",
+  "requestFramePermissions": []
+}
